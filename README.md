@@ -1,6 +1,6 @@
 <p align="center">
   <a href="#selected-work">
-    <img src="assets/anatomy-hero.png" alt="Caprika — I build the product layer around AI agents, turning complex workflows into inspectable, recoverable, shippable systems." width="100%" />
+    <img src="https://cdn.jsdelivr.net/gh/alchemistklk/alchemistklk@07899f31dda0313533e8aa0da4a6452d5656aa04/assets/anatomy-hero.png" alt="Caprika — I build the product layer around AI agents, turning complex workflows into inspectable, recoverable, shippable systems." width="100%" />
   </a>
 </p>
 
@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://github.com/nexu-io/open-design">
-    <img src="assets/anatomy-open-design.png" alt="Open Design — design decisions become inspectable artifacts you can ship. View the Open Design repository." width="100%" />
+    <img src="https://cdn.jsdelivr.net/gh/alchemistklk/alchemistklk@07899f31dda0313533e8aa0da4a6452d5656aa04/assets/anatomy-open-design.png" alt="Open Design — design decisions become inspectable artifacts you can ship. View the Open Design repository." width="100%" />
   </a>
 </p>
 
@@ -18,7 +18,7 @@
 
 <p align="center">
   <a href="https://github.com/nexu-io/nexu">
-    <img src="assets/anatomy-nexu.png" alt="Nexu — agent workflows can stay local, visible, and recoverable. View the Nexu repository." width="100%" />
+    <img src="https://cdn.jsdelivr.net/gh/alchemistklk/alchemistklk@07899f31dda0313533e8aa0da4a6452d5656aa04/assets/anatomy-nexu.png" alt="Nexu — agent workflows can stay local, visible, and recoverable. View the Nexu repository." width="100%" />
   </a>
 </p>
 
@@ -26,7 +26,7 @@
 
 <p align="center">
   <a href="https://github.com/refly-ai/refly">
-    <img src="assets/anatomy-refly.png" alt="Refly — agent skills and tool integrations become reviewable, reusable infrastructure. View the Refly repository." width="100%" />
+    <img src="https://cdn.jsdelivr.net/gh/alchemistklk/alchemistklk@07899f31dda0313533e8aa0da4a6452d5656aa04/assets/anatomy-refly.png" alt="Refly — agent skills and tool integrations become reviewable, reusable infrastructure. View the Refly repository." width="100%" />
   </a>
 </p>
 
@@ -34,7 +34,7 @@
 
 <p align="center">
   <a href="https://github.com/alchemistklk">
-    <img src="assets/anatomy-principles.png" alt="Caprika's operating principles: inspectable artifacts, runnable slices, real repository survival, and product, engineering, and operations as one system. Contact @alchemistklk in Shanghai." width="100%" />
+    <img src="https://cdn.jsdelivr.net/gh/alchemistklk/alchemistklk@07899f31dda0313533e8aa0da4a6452d5656aa04/assets/anatomy-principles.png" alt="Caprika's operating principles: inspectable artifacts, runnable slices, real repository survival, and product, engineering, and operations as one system. Contact @alchemistklk in Shanghai." width="100%" />
   </a>
 </p>
 
