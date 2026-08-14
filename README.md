@@ -5,9 +5,7 @@
   </picture>
 </p>
 
-I build the **product layer around AI agents** — the part that turns a capable model into
-something a team can actually inspect, run, recover, and ship. Local-first runtimes,
-multimodal workflows, Agent UX, and human review.
+I build the **product layer around AI agents** — the part that turns a capable model into something a team can actually inspect, run, recover, and ship. Local-first runtimes, multimodal workflows, Agent UX, and human review.
 
 📍 Shanghai · building at [@nexu-io](https://github.com/nexu-io) and [@refly-ai](https://github.com/refly-ai)
 
@@ -15,14 +13,14 @@ multimodal workflows, Agent UX, and human review.
 
 ## Selected work
 
-| Project | What it is | Stack |
-| :-- | :-- | :-- |
-| **[Open Design](https://github.com/nexu-io/open-design)** | Local-first desktop app that turns your coding agent into a design engine. Prototypes, landing pages, dashboards, slides, images and video — as real files you can export to HTML, PDF, PPTX and MP4. | TypeScript · Electron · BYOK |
-| **[Nexu](https://github.com/nexu-io/nexu)** | Desktop client for OpenClaw. Bridges your agent into WeChat, Feishu, Slack and Discord in one click, so it stays reachable from your phone. | TypeScript · local-first |
-| **[Refly](https://github.com/refly-ai/refly)** | Open-source agent **skills** builder. Define a skill as a workflow, then run it on Claude Code, Cursor, Codex and more. Skills as infrastructure, not prompts. | TypeScript · multi-agent |
-| **[agent-wiki](https://github.com/alchemistklk/agent-wiki)** | Local-first wiki runtime for coding agents — Rust core, JSON CLI, daemon refresh loop, thin MCP adapter. | Rust · MCP |
-| **[caprika-agent-lab](https://github.com/alchemistklk/caprika-agent-lab)** | Small, runnable AI product patterns pulled out of real agent work. One idea per folder, each one executable. | Mixed |
-| **[director-frame-atlas](https://github.com/alchemistklk/director-frame-atlas)** | Reference-driven prompt studies that translate iconic film frames into original image-generation systems. | Prompt systems |
+| Project | What it is |
+| :-- | :-- |
+| **[Open Design](https://github.com/nexu-io/open-design)** | Local-first desktop app that turns your coding agent into a design engine. Prototypes, landing pages, dashboards, slides, images and video — as real files you can export to HTML, PDF, PPTX and MP4. <br/> `TypeScript` `Electron` `BYOK` |
+| **[Nexu](https://github.com/nexu-io/nexu)** | Desktop client for OpenClaw. Bridges your agent into WeChat, Feishu, Slack and Discord in one click, so it stays reachable from your phone. <br/> `TypeScript` `local-first` |
+| **[Refly](https://github.com/refly-ai/refly)** | Open-source agent **skills** builder. Define a skill as a workflow, then run it on Claude Code, Cursor, Codex and more. Skills as infrastructure, not prompts. <br/> `TypeScript` `multi-agent` |
+| **[agent-wiki](https://github.com/alchemistklk/agent-wiki)** | Local-first wiki runtime for coding agents — Rust core, JSON CLI, daemon refresh loop, thin MCP adapter. <br/> `Rust` `MCP` |
+| **[caprika-agent-lab](https://github.com/alchemistklk/caprika-agent-lab)** | Small, runnable AI product patterns pulled out of real agent work. One idea per folder, each one executable. <br/> `patterns` |
+| **[director-frame-atlas](https://github.com/alchemistklk/director-frame-atlas)** | Reference-driven prompt studies that translate iconic film frames into original image-generation systems. <br/> `prompt-systems` |
 
 ---
 
@@ -42,15 +40,12 @@ multimodal workflows, Agent UX, and human review.
 
 ## Elsewhere in this profile
 
-Rust and systems work (`miniraft-rust`, `agent-wiki`), earlier Web3 and smart-contract
-projects (`linkportal`, `pledgev2`), and ML fundamentals (`nanoGPT`, `cs224n`). The AI
-agent work above is where I spend my time now.
+Rust and systems work (`agent-wiki`, `codex-hud`), earlier Web3 and smart-contract work (`linkportal`), and ML fundamentals (`nanoGPT`, `llama-dev`). The AI agent work above is where I spend my time now.
 
 ---
 
 ## Let's build
 
-I collaborate on open source that makes AI agents useful in real work — happy to talk
-about a project, trade feedback, or pair on something hard.
+I collaborate on open source that makes AI agents useful in real work — happy to talk about a project, trade feedback, or pair on something hard.
 
 **[@alchemistklk](https://github.com/alchemistklk)** · Shanghai, China
