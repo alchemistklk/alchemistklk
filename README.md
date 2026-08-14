@@ -33,6 +33,16 @@ I build the **product layer around AI agents** — the part that turns a capable
 
 ---
 
+## Closed-source work
+
+Most of my day job lives in private repositories. Two threads worth naming.
+
+**Taking an AI product to paid.** I built the commercial layer for a multi-tenant AI workspace end to end — a credit wallet, per-seat team plans running alongside personal subscriptions, upgrades that cross plan and billing interval, proration disclosed before anyone is charged, and a ledger that reconciles on a schedule instead of trusting a single write. The happy path was never the hard part. The hard part was checkout sessions that expire mid-flow, seat changes that must charge only the delta, and usage rollups that stay correct when the billing window moves underneath them.
+
+**A multimodal layer that survives its providers.** I designed the control plane for image and video generation. Providers sit behind a kind-keyed registry, so the execution path carries no per-provider branching — adding one is a registration and a catalog row, not a new code path. On top of that: an idempotency state machine keyed on the provider call, so a retry can't double-charge or double-generate; pricing that stays correct when a request fails over to another provider or tier; and a hardened fetch policy for provider output, which is untrusted input like any other.
+
+---
+
 ## How I work
 
 **Systems over prompts.** I design for inspection, recovery, and trust — end to end.
