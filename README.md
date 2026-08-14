@@ -17,9 +17,9 @@ multimodal workflows, Agent UX, and human review.
 
 | Project | What it is | Stack |
 | :-- | :-- | :-- |
-| **[Open Design](https://github.com/nexu-io/open-design)** ↗ | Local-first desktop app that turns your coding agent into a design engine. Prototypes, landing pages, dashboards, slides, images and video — as real files you can export to HTML, PDF, PPTX and MP4. | TypeScript · Electron · BYOK |
-| **[Nexu](https://github.com/nexu-io/nexu)** ↗ | Desktop client for OpenClaw. Bridges your agent into WeChat, Feishu, Slack and Discord in one click, so it stays reachable from your phone. | TypeScript · local-first |
-| **[Refly](https://github.com/refly-ai/refly)** ↗ | Open-source agent **skills** builder. Define a skill as a workflow, then run it on Claude Code, Cursor, Codex and more. Skills as infrastructure, not prompts. | TypeScript · multi-agent |
+| **[Open Design](https://github.com/nexu-io/open-design)** | Local-first desktop app that turns your coding agent into a design engine. Prototypes, landing pages, dashboards, slides, images and video — as real files you can export to HTML, PDF, PPTX and MP4. | TypeScript · Electron · BYOK |
+| **[Nexu](https://github.com/nexu-io/nexu)** | Desktop client for OpenClaw. Bridges your agent into WeChat, Feishu, Slack and Discord in one click, so it stays reachable from your phone. | TypeScript · local-first |
+| **[Refly](https://github.com/refly-ai/refly)** | Open-source agent **skills** builder. Define a skill as a workflow, then run it on Claude Code, Cursor, Codex and more. Skills as infrastructure, not prompts. | TypeScript · multi-agent |
 | **[agent-wiki](https://github.com/alchemistklk/agent-wiki)** | Local-first wiki runtime for coding agents — Rust core, JSON CLI, daemon refresh loop, thin MCP adapter. | Rust · MCP |
 | **[caprika-agent-lab](https://github.com/alchemistklk/caprika-agent-lab)** | Small, runnable AI product patterns pulled out of real agent work. One idea per folder, each one executable. | Mixed |
 | **[director-frame-atlas](https://github.com/alchemistklk/director-frame-atlas)** | Reference-driven prompt studies that translate iconic film frames into original image-generation systems. | Prompt systems |
