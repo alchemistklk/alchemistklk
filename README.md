@@ -1,44 +1,56 @@
 <p align="center">
-  <a href="#selected-work">
-    <img src="https://cdn.jsdelivr.net/gh/alchemistklk/alchemistklk@07899f31dda0313533e8aa0da4a6452d5656aa04/assets/anatomy-hero.png" alt="Caprika — I build the product layer around AI agents, turning complex workflows into inspectable, recoverable, shippable systems." width="100%" />
-  </a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/alchemistklk/alchemistklk/main/assets/v2/hero-dark.png" />
+    <img src="https://raw.githubusercontent.com/alchemistklk/alchemistklk/main/assets/v2/hero-light.png" alt="Caprika — I build the product layer around AI agents, turning complex workflows into inspectable, recoverable, shippable systems. The product anatomy: idea, tools and models and files, reviewable workflow, product capability." width="100%" />
+  </picture>
 </p>
 
-<p align="center"><strong>Agent capabilities become systems people can inspect, recover, and ship.</strong></p>
+I build the **product layer around AI agents** — the part that turns a capable model into
+something a team can actually inspect, run, recover, and ship. Local-first runtimes,
+multimodal workflows, Agent UX, and human review.
 
-<a id="selected-work"></a>
+📍 Shanghai · building at [@nexu-io](https://github.com/nexu-io) and [@refly-ai](https://github.com/refly-ai)
 
-<p align="center">
-  <a href="https://github.com/nexu-io/open-design">
-    <img src="https://cdn.jsdelivr.net/gh/alchemistklk/alchemistklk@07899f31dda0313533e8aa0da4a6452d5656aa04/assets/anatomy-open-design.png" alt="Open Design — design decisions become inspectable artifacts you can ship. View the Open Design repository." width="100%" />
-  </a>
-</p>
+---
 
-<p align="center"><sub><a href="https://github.com/nexu-io/open-design"><strong>OPEN DESIGN ↗</strong></a> · Local-first creative workflows that produce real, reviewable files.</sub></p>
+## Selected work
 
-<p align="center">
-  <a href="https://github.com/nexu-io/nexu">
-    <img src="https://cdn.jsdelivr.net/gh/alchemistklk/alchemistklk@07899f31dda0313533e8aa0da4a6452d5656aa04/assets/anatomy-nexu.png" alt="Nexu — agent workflows can stay local, visible, and recoverable. View the Nexu repository." width="100%" />
-  </a>
-</p>
+| Project | What it is | Stack |
+| :-- | :-- | :-- |
+| **[Open Design](https://github.com/nexu-io/open-design)** ↗ | Local-first desktop app that turns your coding agent into a design engine. Prototypes, landing pages, dashboards, slides, images and video — as real files you can export to HTML, PDF, PPTX and MP4. | TypeScript · Electron · BYOK |
+| **[Nexu](https://github.com/nexu-io/nexu)** ↗ | Desktop client for OpenClaw. Bridges your agent into WeChat, Feishu, Slack and Discord in one click, so it stays reachable from your phone. | TypeScript · local-first |
+| **[Refly](https://github.com/refly-ai/refly)** ↗ | Open-source agent **skills** builder. Define a skill as a workflow, then run it on Claude Code, Cursor, Codex and more. Skills as infrastructure, not prompts. | TypeScript · multi-agent |
+| **[agent-wiki](https://github.com/alchemistklk/agent-wiki)** | Local-first wiki runtime for coding agents — Rust core, JSON CLI, daemon refresh loop, thin MCP adapter. | Rust · MCP |
+| **[caprika-agent-lab](https://github.com/alchemistklk/caprika-agent-lab)** | Small, runnable AI product patterns pulled out of real agent work. One idea per folder, each one executable. | Mixed |
+| **[director-frame-atlas](https://github.com/alchemistklk/director-frame-atlas)** | Reference-driven prompt studies that translate iconic film frames into original image-generation systems. | Prompt systems |
 
-<p align="center"><sub><a href="https://github.com/nexu-io/nexu"><strong>NEXU ↗</strong></a> · A local-first OpenClaw desktop client connecting agents to real communication channels.</sub></p>
+---
 
-<p align="center">
-  <a href="https://github.com/refly-ai/refly">
-    <img src="https://cdn.jsdelivr.net/gh/alchemistklk/alchemistklk@07899f31dda0313533e8aa0da4a6452d5656aa04/assets/anatomy-refly.png" alt="Refly — agent skills and tool integrations become reviewable, reusable infrastructure. View the Refly repository." width="100%" />
-  </a>
-</p>
+## How I work
 
-<p align="center"><sub><a href="https://github.com/refly-ai/refly"><strong>REFLY ↗</strong></a> · Agent skills and tool integrations treated as reusable infrastructure.</sub></p>
+**Systems over prompts.** I design for inspection, recovery, and trust — end to end.
 
-<p align="center">
-  <a href="https://github.com/alchemistklk">
-    <img src="https://cdn.jsdelivr.net/gh/alchemistklk/alchemistklk@07899f31dda0313533e8aa0da4a6452d5656aa04/assets/anatomy-principles.png" alt="Caprika's operating principles: inspectable artifacts, runnable slices, real repository survival, and product, engineering, and operations as one system. Contact @alchemistklk in Shanghai." width="100%" />
-  </a>
-</p>
+- **Inspectable artifacts** — every step leaves a clear trace: inputs, tools, outputs, decisions.
+- **Runnable slices** — work stays modular, re-runnable, and safe to iterate on.
+- **Real repository survival** — built for actual repos, teams, packaging, deployment, maintenance.
+- **Product + engineering + operations** — one system from idea to capability.
 
-<p align="center">
-  <strong>I build systems people can inspect, run, recover, and trust.</strong><br />
-  <sub><a href="https://github.com/alchemistklk">@alchemistklk</a> · Shanghai · open to thoughtful collaboration</sub>
-</p>
+> I don't build chat experiences.
+> I build systems people can **inspect**, **run**, **recover**, and **trust**.
+
+---
+
+## Elsewhere in this profile
+
+Rust and systems work (`miniraft-rust`, `agent-wiki`), earlier Web3 and smart-contract
+projects (`linkportal`, `pledgev2`), and ML fundamentals (`nanoGPT`, `cs224n`). The AI
+agent work above is where I spend my time now.
+
+---
+
+## Let's build
+
+I collaborate on open source that makes AI agents useful in real work — happy to talk
+about a project, trade feedback, or pair on something hard.
+
+**[@alchemistklk](https://github.com/alchemistklk)** · Shanghai, China
