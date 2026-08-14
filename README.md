@@ -38,12 +38,6 @@ I build the **product layer around AI agents** — the part that turns a capable
 
 ---
 
-## Elsewhere in this profile
-
-Rust and systems work (`agent-wiki`, `codex-hud`), earlier Web3 and smart-contract work (`linkportal`), and ML fundamentals (`nanoGPT`, `llama-dev`). The AI agent work above is where I spend my time now.
-
----
-
 ## Let's build
 
 I collaborate on open source that makes AI agents useful in real work — happy to talk about a project, trade feedback, or pair on something hard.
