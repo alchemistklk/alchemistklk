@@ -9,6 +9,15 @@ I build the **product layer around AI agents** — the part that turns a capable
 
 📍 Shanghai · building at [@nexu-io](https://github.com/nexu-io) and [@refly-ai](https://github.com/refly-ai)
 
+<!-- stats:start -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/alchemistklk/alchemistklk/main/assets/v2/stats-dark.png" />
+    <img src="https://raw.githubusercontent.com/alchemistklk/alchemistklk/main/assets/v2/stats-light.png" alt="Activity over the last 12 months: 863 contributions, 271 pull requests opened, 180 reviews given, across 11 active repositories. Updated 2026-08-14." width="100%" />
+  </picture>
+</p>
+<!-- stats:end -->
+
 ---
 
 ## Selected work
