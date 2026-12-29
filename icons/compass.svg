@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" shape-rendering="crispEdges">
+  <path d="M5 0h6v2h3v3h2v6h-2v3h-3v2H5v-2H2v-3H0V5h2V2h3Z" fill="#252B4B"/>
+  <path d="M5 1h6v2h2v2h2v6h-2v2h-2v2H5v-2H3v-2H1V5h2V3h2Z" fill="#72D9F2"/>
+  <path d="M12 4v3h-2v2H7V6h2V4Z" fill="#E45364"/>
+  <path d="M4 12V9h2V7h3v3H7v2Z" fill="#5082E5"/>
+  <rect x="7" y="7" width="2" height="2" fill="#FFF2D0"/>
+</svg>
