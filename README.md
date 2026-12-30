@@ -96,7 +96,3 @@ My five [npm](https://www.npmjs.com/~caprika) packages had **6,835 downloads** f
 [![GitHub contribution graph](https://ghchart.rshah.org/alchemistklk)](https://github.com/alchemistklk?tab=overview)
 
 [![@a1chzt](https://img.shields.io/badge/-@a1chzt-151515?style=flat-square&logo=x&logoColor=white)](https://x.com/a1chzt) [![caprika](https://img.shields.io/badge/-caprika-CB3837?style=flat-square&logo=npm&logoColor=white)](https://www.npmjs.com/~caprika) [![alchemistklk](https://img.shields.io/badge/-alchemistklk-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/alchemistklk)
-
----
-
-![Caprika’s pixel-art desk with a sleeping cat and mountains outside](./caprika.png)
