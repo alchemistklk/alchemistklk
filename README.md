@@ -4,17 +4,17 @@ I’m a distributed systems engineer and a core maintainer of [Open Design](http
 
 <img src="https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&amp;logo=typescript&amp;logoColor=white" alt="TypeScript" height="17"> <img src="https://img.shields.io/badge/-Go-007D9C?style=flat-square&amp;logo=go&amp;logoColor=white" alt="Go" height="17"> <img src="https://img.shields.io/badge/-Rust-A34728?style=flat-square&amp;logo=rust&amp;logoColor=white" alt="Rust" height="17"> <img src="https://img.shields.io/badge/-Python-366994?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python" height="17"> <img src="https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&amp;logo=postgresql&amp;logoColor=white" alt="PostgreSQL" height="17">
 
-[中文主页](./README.zh-CN.md) · [6,835 npm downloads](#pi-extensions) · [45 issues](https://github.com/search?type=issues&q=is%3Aissue+is%3Apublic+author%3Aalchemistklk+created%3A2026-01-01..2026-12-29) · [X](https://x.com/a1chzt)
+[6,835 npm downloads](#pi-extensions) · [45 issues](https://github.com/search?type=issues&q=is%3Aissue+is%3Apublic+author%3Aalchemistklk+created%3A2026-01-01..2026-12-29) · [X](https://x.com/a1chzt)
 
 ### Open source contributions
 
-<img src="./icons/design.svg" alt="" width="18" height="18" align="absmiddle"> **[Open Design](https://github.com/nexu-io/open-design)** [<img src="https://img.shields.io/github/stars/nexu-io/open-design?style=flat&amp;label=%E2%98%85&amp;labelColor=334155&amp;color=475569" height="17" alt="Open Design stars" align="absmiddle">](https://github.com/nexu-io/open-design/stargazers) · [158 PRs](https://github.com/nexu-io/open-design/pulls?q=is%3Apr+is%3Amerged+author%3Aalchemistklk) — Edit & share<br>
-<img src="./icons/terminal.svg" alt="" width="18" height="18" align="absmiddle"> **[Refly](https://github.com/refly-ai/refly)** [<img src="https://img.shields.io/github/stars/refly-ai/refly?style=flat&amp;label=%E2%98%85&amp;labelColor=334155&amp;color=475569" height="17" alt="Refly stars" align="absmiddle">](https://github.com/refly-ai/refly/stargazers) · [79 PRs](https://github.com/refly-ai/refly/pulls?q=is%3Apr+is%3Amerged+author%3Aalchemistklk) — CLI & parallel tools<br>
-<img src="./icons/chat.svg" alt="" width="18" height="18" align="absmiddle"> **[Nexu](https://github.com/nexu-io/nexu)** [<img src="https://img.shields.io/github/stars/nexu-io/nexu?style=flat&amp;label=%E2%98%85&amp;labelColor=334155&amp;color=475569" height="17" alt="Nexu stars" align="absmiddle">](https://github.com/nexu-io/nexu/stargazers) · [54 PRs](https://github.com/nexu-io/nexu/pulls?q=is%3Apr+is%3Amerged+author%3Aalchemistklk) — Desktop & Feishu<br>
-<img src="./icons/books.svg" alt="" width="18" height="18" align="absmiddle"> **[Refly Skills](https://github.com/refly-ai/refly-skills)** [<img src="https://img.shields.io/github/stars/refly-ai/refly-skills?style=flat&amp;label=%E2%98%85&amp;labelColor=334155&amp;color=475569" height="17" alt="Refly Skills stars" align="absmiddle">](https://github.com/refly-ai/refly-skills/stargazers) · [2 PRs](https://github.com/refly-ai/refly-skills/pulls?q=is%3Apr+is%3Amerged+author%3Aalchemistklk) — Catalog & docs
+<img src="./icons/design.svg" alt="" width="18" height="18" align="absmiddle"> **[Open Design](https://github.com/nexu-io/open-design)** [<img src="https://img.shields.io/github/stars/nexu-io/open-design?style=flat&amp;label=%E2%98%85&amp;labelColor=334155&amp;color=475569" height="17" alt="Open Design stars" align="absmiddle">](https://github.com/nexu-io/open-design/stargazers) — Edit & share<br>
+<img src="./icons/terminal.svg" alt="" width="18" height="18" align="absmiddle"> **[Refly](https://github.com/refly-ai/refly)** [<img src="https://img.shields.io/github/stars/refly-ai/refly?style=flat&amp;label=%E2%98%85&amp;labelColor=334155&amp;color=475569" height="17" alt="Refly stars" align="absmiddle">](https://github.com/refly-ai/refly/stargazers) — CLI & parallel tools<br>
+<img src="./icons/chat.svg" alt="" width="18" height="18" align="absmiddle"> **[Nexu](https://github.com/nexu-io/nexu)** [<img src="https://img.shields.io/github/stars/nexu-io/nexu?style=flat&amp;label=%E2%98%85&amp;labelColor=334155&amp;color=475569" height="17" alt="Nexu stars" align="absmiddle">](https://github.com/nexu-io/nexu/stargazers) — Desktop & Feishu<br>
+<img src="./icons/books.svg" alt="" width="18" height="18" align="absmiddle"> **[Refly Skills](https://github.com/refly-ai/refly-skills)** [<img src="https://img.shields.io/github/stars/refly-ai/refly-skills?style=flat&amp;label=%E2%98%85&amp;labelColor=334155&amp;color=475569" height="17" alt="Refly Skills stars" align="absmiddle">](https://github.com/refly-ai/refly-skills/stargazers) — Catalog & docs
 
 <details>
-<summary>Selected PRs across six projects</summary>
+<summary>Selected contributions</summary>
 
 - **Open Design** — [Publish and pause share links with synced comments](https://github.com/nexu-io/open-design/pull/8408)
 - **Open Design** — [Inspect and edit page elements](https://github.com/nexu-io/open-design/pull/1448)
@@ -24,8 +24,6 @@ I’m a distributed systems engineer and a core maintainer of [Open Design](http
 - **Refly Skills** — [Document skill categories and execution patterns](https://github.com/refly-ai/refly-skills/pull/49)
 - **OpenGame** — [Wait for a saved design before marking annotations](https://github.com/nexu-io/opengame/pull/1306)
 - **OpenTV** — [Refresh desktop balances after web top-ups](https://github.com/nexu-io/opentv/pull/240)
-
-<sub>PR counts include my merged pull requests through Dec 29, 2026.</sub>
 
 </details>
 
@@ -48,7 +46,7 @@ My five [npm](https://www.npmjs.com/~caprika) packages had **6,835 downloads** f
 
 </details>
 
-### Six merged PRs in the Pi ecosystem
+### Pi ecosystem contributions
 
 - **[Pi Fabric](https://github.com/fabric-runtime/pi-fabric)** — Shell & images&nbsp;[#51](https://github.com/fabric-runtime/pi-fabric/pull/51)&nbsp;[#71](https://github.com/fabric-runtime/pi-fabric/pull/71)&nbsp;[#77](https://github.com/fabric-runtime/pi-fabric/pull/77)&nbsp;[#134](https://github.com/fabric-runtime/pi-fabric/pull/134)
 - **[Pi Lens](https://github.com/apmantza/pi-lens)** — Skip unaffected files&nbsp;[#2055](https://github.com/apmantza/pi-lens/pull/2055)
